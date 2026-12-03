@@ -1,0 +1,1048 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Evan Schlichting, Mechanical Engineering student and undergraduate researcher in Ground Effect Research at Loras College.">
+
+  <title>Evan Schlichting | Ground Effect Research</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f8f6f1;
+      --ink: #1d252d;
+      --muted: #626c74;
+      --accent: #d94c0b;
+      --border: #e4e0d8;
+      --dark: #20272d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: auto;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(46px, 6vw, 78px);
+      letter-spacing: -.055em;
+      margin: 18px 0;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 45px);
+      letter-spacing: -.04em;
+      margin: 12px 0 0;
+    }
+
+    h3 {
+      font-size: 20px;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 82px;
+      gap: 20px;
+    }
+
+    .brand {
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: .04em;
+      line-height: 1.2;
+    }
+
+    .brand small {
+      display: block;
+      letter-spacing: .35em;
+      font-size: 9px;
+      margin-top: 6px;
+    }
+
+    .brand-mark {
+      color: var(--accent);
+      font-size: 29px;
+      margin-right: 9px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover,
+    .breadcrumb a:hover {
+      color: var(--accent);
+    }
+
+    /* HERO SECTION */
+
+    .hero {
+      padding: 65px 0 95px;
+    }
+
+    .breadcrumb {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 52px;
+    }
+
+    .breadcrumb a {
+      text-decoration: none;
+    }
+
+    .breadcrumb span,
+    .eyebrow {
+      color: var(--accent);
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: .86fr 1.14fr;
+      align-items: center;
+      gap: 78px;
+    }
+
+    .portrait-wrap {
+      position: relative;
+    }
+
+    .portrait {
+      display: block;
+      width: 100%;
+      height: 470px;
+      object-fit: cover;
+      object-position: center 25%;
+      border-radius: 7px;
+      background: #dedbd5;
+    }
+
+    .portrait-label {
+      position: absolute;
+      bottom: -16px;
+      right: -10px;
+      background: var(--accent);
+      color: white;
+      padding: 15px 20px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+
+    .role {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .affiliation {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .lead {
+      font-size: 17px;
+      color: #4c565d;
+      margin: 26px 0;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+    }
+
+    .button {
+      display: inline-flex;
+      padding: 12px 18px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      border: 1px solid var(--ink);
+      transition: .2s;
+    }
+
+    .button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: white;
+    }
+
+    .button:hover {
+      opacity: .8;
+    }
+
+    /* GENERAL SECTIONS */
+
+    .section {
+      padding: 85px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 38px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+    }
+
+    .two-col p {
+      margin: 0 0 19px;
+      color: #4c565d;
+    }
+
+    /* EDUCATION */
+
+    .education-card {
+      padding: 30px;
+      background: white;
+      border: 1px solid var(--border);
+    }
+
+    .education-card h3 {
+      margin: 10px 0;
+    }
+
+    .education-card p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* RESEARCH SECTION */
+
+    .dark-section {
+      background: var(--dark);
+      color: white;
+    }
+
+    .dark-section .section-header h2 {
+      color: white;
+    }
+
+    .feature {
+      border: 1px solid #45505a;
+      background: #2b343c;
+      padding: 34px;
+      margin-bottom: 18px;
+    }
+
+    .feature h3 {
+      font-size: 26px;
+      margin: 13px 0;
+    }
+
+    .feature p {
+      color: #c8cdd1;
+      max-width: 850px;
+      margin: 0 0 18px;
+    }
+
+    .feature .eyebrow {
+      color: #ff8a4b;
+    }
+
+    .dark-link {
+      color: #ff9d68;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* EXPERIENCE, SKILLS AND CONTACT */
+
+    .project-grid,
+    .skill-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .project-card,
+    .skill-card,
+    .contact-card {
+      padding: 30px;
+      background: white;
+      border: 1px solid var(--border);
+    }
+
+    .project-card h3,
+    .skill-card h3,
+    .contact-card h3 {
+      margin: 8px 0 12px;
+    }
+
+    .project-card p,
+    .skill-card p,
+    .contact-card p {
+      color: var(--muted);
+      margin: 0 0 14px;
+      font-size: 14px;
+    }
+
+    .project-card a,
+    .contact-card a {
+      color: var(--accent);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    .source-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #192027;
+      color: #c6ccd1;
+      padding: 34px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 12px;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    /* RESPONSIVE DESIGN */
+
+    @media (max-width: 850px) {
+      .hero-grid,
+      .two-col {
+        grid-template-columns: 1fr;
+        gap: 34px;
+      }
+
+      .portrait {
+        max-width: 450px;
+        height: 420px;
+      }
+
+      .hero {
+        padding: 40px 0 70px;
+      }
+
+      .breadcrumb {
+        margin-bottom: 28px;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .nav-content {
+        padding: 16px 0;
+        flex-wrap: wrap;
+      }
+
+      .project-grid,
+      .skill-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 58px 0;
+      }
+
+      .portrait {
+        height: 390px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+
+/* ACADEMIC BACKGROUND */
+
+.education-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    padding: 32px;
+}
+
+.education-card h3 {
+    margin: 12px 0;
+}
+
+.education-card p {
+    margin: 6px 0;
+}
+
+.education-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    border-top: 1px solid var(--border);
+    margin-top: 25px;
+    padding-top: 25px;
+}
+
+.education-details span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.education-details strong {
+    display: block;
+    margin-top: 5px;
+    font-size: 17px;
+}
+
+@media (max-width: 700px) {
+
+    .education-details {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="navbar">
+    <div class="container nav-content">
+
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">⌁</span>
+        GROUND EFFECT
+        <small>RESEARCH</small>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#team">Our Team</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+      <div class="container">
+
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a> /
+          <a href="../index.html#team">Research Team</a> /
+          <span>Evan Schlichting</span>
+        </div>
+
+        <div class="hero-grid">
+
+          <div class="portrait-wrap">
+
+            <img
+              src="../images/evan.jpg"
+              alt="Portrait of Evan Schlichting"
+              class="portrait"
+            >
+
+            <div class="portrait-label">
+              STUDENT RESEARCHER
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="eyebrow">
+              Ground Effect Research / Student
+            </div>
+
+            <h1>Evan<br>Schlichting.</h1>
+
+            <div class="role">
+              Undergraduate Mechanical Engineering Student
+            </div>
+
+            <div class="affiliation">
+              Loras College · Dubuque, Iowa
+            </div>
+
+            <p class="lead">
+              Interested in aerospace, aerodynamics, automotive
+              engineering, and mechanical design. As a member of
+              the Ground Effect Research team, I contribute through
+              technical report writing and research documentation,
+              helping communicate complex engineering concepts in
+              a clear and accessible way.
+            </p>
+
+            <div class="actions">
+
+              <a
+                class="button primary"
+                href="mailto:evan.schlichting@loras.edu"
+              >
+                Contact Me ↗
+              </a>
+
+              <a
+                class="button"
+                href="https://www.linkedin.com/in/evan-schlichting-b9b673329/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn Profile ↗
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+
+    <section class="section" id="about">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">01 / Background</div>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="two-col">
+
+          <div>
+
+            <p>
+              I'm originally from Freeburg, Illinois, and am
+              currently a junior at Loras College pursuing a
+              Bachelor of Science in Mechanical Engineering.
+              My primary engineering interests include aerospace,
+              aerodynamics, and automotive engineering.
+            </p>
+
+            <p>
+              I particularly enjoy engineering design and CAD
+              modeling, as well as the hands-on process of turning
+              concepts into physical products through prototyping,
+              fabrication, and manufacturing.
+            </p>
+
+          </div>
+
+          <div>
+
+            <p>
+              I'm also interested in failure analysis and
+              understanding why mechanical systems or individual
+              components fail. I enjoy investigating engineering
+              problems and learning how designs can be improved.
+            </p>
+
+            <p>
+              Outside of engineering, I enjoy cars, weather,
+              and running. I'm a member of the Loras College
+              men's cross country and track and field teams.
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+   
+<!-- EDUCATION -->
+
+<section class="section" id="education">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <div class="eyebrow">02 / Education</div>
+
+            <h2>Academic Background</h2>
+
+        </div>
+
+        <div class="education-card">
+
+            <div class="eyebrow">Loras College</div>
+
+            <h3>Mechanical Engineering</h3>
+
+            <p>Bachelor of Science</p>
+
+            <p>Dubuque, Iowa, United States</p>
+
+            <div class="education-details">
+
+    <div>
+        <span>Expected Graduation</span>
+        <strong>May 2028</strong>
+    </div>
+
+    <div>
+        <span>Academic GPA</span>
+        <strong>3.68 / 4.00</strong>
+    </div>
+
+    <div>
+        <span>Academic Recognition</span>
+        <strong>Dean's List · 5 Semesters</strong>
+    </div>
+
+</div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- FEATURED RESEARCH -->
+
+    <section class="section dark-section" id="research">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">03 / Featured Research</div>
+          <h2>Ground Effect Research</h2>
+        </div>
+
+        <article class="feature">
+
+          <div class="eyebrow">
+            Undergraduate Student Researcher
+          </div>
+
+          <h3>
+            Technical Writing &amp; Research Documentation
+          </h3>
+
+          <p>
+            Contributing to an ongoing research project investigating
+            the aerodynamic behavior of aircraft operating near
+            the ground and the potential applications of ground
+            effect in commercial aviation.
+          </p>
+
+          <p>
+            My primary responsibility within the research team
+            has been technical report writing. I help organize,
+            describe, and communicate our research objectives,
+            methodology, and technical concepts in a readable
+            and easy-to-understand format.
+          </p>
+
+          <p>
+            This research connects my interests in aerospace
+            engineering, aerodynamics, and mechanical design.
+            As the project develops, our team will continue
+            documenting its methodology and findings.
+          </p>
+
+          <a
+            class="dark-link"
+            href="../index.html#research"
+          >
+            Explore Ground Effect Research →
+          </a>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ENGINEERING EXPERIENCE -->
+
+    <section class="section" id="experience">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">04 / Engineering Work</div>
+          <h2>Engineering Experience</h2>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- JOHN DEERE -->
+
+          <article class="project-card">
+
+            <div class="eyebrow">
+              Manufacturing / October 2026 – Present
+            </div>
+
+            <h3>John Deere Dubuque Works</h3>
+
+            <p>
+              <strong>
+                Manufacturing Engineer / Part-Time Student
+              </strong>
+            </p>
+
+            <p>
+              Collaborating with engineering and manufacturing
+              teams to ensure the quality of fabricated parts
+              and assemblies, while supporting improvements
+              in fabrication and assembly processes within
+              a large-scale manufacturing environment.
+            </p>
+
+          </article>
+
+          <!-- HABET INTERNSHIP -->
+
+          <article class="project-card">
+
+            <div class="eyebrow">
+              Aerospace / Summer 2026
+            </div>
+
+            <h3>Iowa Space Grant Consortium — HABET</h3>
+
+            <p>
+              <strong>Intern · Iowa State University</strong>
+            </p>
+
+            <p>
+              Worked alongside a team of eight interns to
+              integrate customer instrumentation into high-altitude
+              weather balloons. Responsibilities included designing
+              and modifying CAD models, editing flight systems,
+              soldering electronics, and building and testing
+              electrical circuits.
+            </p>
+
+          </article>
+
+          <!-- DUHAWK RACING -->
+
+          <article class="project-card">
+
+            <div class="eyebrow">
+              Automotive / January 2026 – Present
+            </div>
+
+            <h3>Duhawk Racing — Baja SAE</h3>
+
+            <p>
+              <strong>Team Member</strong>
+            </p>
+
+            <p>
+              Participating in the design, machining, and
+              fabrication of a vehicle with the goal of
+              competing in a Baja SAE event. This experience
+              connects mechanical design with practical
+              manufacturing and automotive engineering.
+            </p>
+
+          </article>
+
+          <!-- RED BUD INDUSTRIES -->
+
+          <article class="project-card">
+
+            <div class="eyebrow">
+              Industrial Engineering / 2025
+            </div>
+
+            <h3>Red Bud Industries</h3>
+
+            <p>
+              <strong>Maintenance · June – December 2025</strong>
+            </p>
+
+            <p>
+              Collaborated with a maintenance team to solve
+              industrial shop problems, repair and relocate
+              machinery, fit pipes, and complete basic electrical
+              work. Developed practical designs to support
+              fabrication and maintenance solutions.
+            </p>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL INTERESTS AND SKILLS -->
+
+    <section class="section" id="skills">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">05 / Technical Experience</div>
+          <h2>Engineering Interests &amp; Skills</h2>
+        </div>
+
+        <div class="skill-grid">
+
+          <div class="skill-card">
+
+            <h3>Aerospace &amp; Aerodynamics</h3>
+
+            <p>
+              Aircraft design, aerodynamic behavior,
+              ground effect, and the application of
+              engineering principles to aviation.
+            </p>
+
+          </div>
+
+          <div class="skill-card">
+
+            <h3>Automotive Engineering</h3>
+
+            <p>
+              Vehicle design, mechanical systems,
+              automotive technology, and practical
+              engineering applications through Baja SAE.
+            </p>
+
+          </div>
+
+          <div class="skill-card">
+
+            <h3>Mechanical Design &amp; CAD</h3>
+
+            <p>
+              SolidWorks, Onshape, mechanical modeling,
+              component design, and the development
+              of engineering concepts.
+            </p>
+
+          </div>
+
+          <div class="skill-card">
+
+            <h3>Prototyping &amp; Manufacturing</h3>
+
+            <p>
+              Hands-on fabrication, machining, assembly,
+              prototyping, electronics, and industrial
+              manufacturing processes.
+            </p>
+
+          </div>
+
+          <div class="skill-card">
+
+            <h3>Failure Analysis</h3>
+
+            <p>
+              An interest in understanding the causes
+              of mechanical and design failures, and
+              exploring opportunities for improvement.
+            </p>
+
+          </div>
+
+          <div class="skill-card">
+
+            <h3>Data Analysis &amp; Documentation</h3>
+
+            <p>
+              Microsoft Excel, LoggerPro, technical
+              report writing, engineering documentation,
+              and research communication.
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES AND PERSONAL INTERESTS -->
+
+    <section class="section" id="activities">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">06 / Beyond Engineering</div>
+          <h2>Athletics &amp; Leadership</h2>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card">
+
+            <div class="eyebrow">
+              NCAA Division III / 2024 – Present
+            </div>
+
+            <h3>Cross Country &amp; Track and Field</h3>
+
+            <p>
+              Member of the Loras College men's cross
+              country and track and field teams. Varsity
+              cross country athlete during the 2025 and
+              2026 seasons and a 2025 NCAA Division III
+              cross country national qualifier.
+            </p>
+
+          </article>
+
+          <article class="project-card">
+
+            <div class="eyebrow">
+              Leadership / Community Service
+            </div>
+
+            <h3>Eagle Scout</h3>
+
+            <p>
+              Earned the rank of Eagle Scout through
+              Troop 30. My Eagle Scout project involved
+              fundraising, purchasing materials, and
+              assembling a trailhead kiosk, benches,
+              and landscaping at Freeburg Recreation Park.
+            </p>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="section" id="contact">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">07 / Connect</div>
+          <h2>Contact &amp; Professional Profiles</h2>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-card">
+
+            <h3>Email</h3>
+
+            <p>
+              <a href="mailto:evan.schlichting@loras.edu">
+                evan.schlichting@loras.edu
+              </a>
+            </p>
+
+          </div>
+
+          <div class="contact-card">
+
+            <h3>LinkedIn</h3>
+
+            <p>
+              <a
+                href="https://www.linkedin.com/in/evan-schlichting-b9b673329/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View LinkedIn Profile ↗
+              </a>
+            </p>
+
+          </div>
+
+        </div>
+
+        <p class="source-note">
+          Research responsibilities and engineering experience
+          reflect the student's reported contributions and
+          professional background.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container footer-inner">
+
+      <span>
+        Ground Effect Research · Loras College
+      </span>
+
+      <a href="../index.html#team">
+        ← Back to Research Team
+      </a>
+
+    </div>
+  </footer>
+
+</body>
+</html>
