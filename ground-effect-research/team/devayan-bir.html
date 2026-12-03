@@ -1,0 +1,822 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet Dr. Devayan Bir, faculty advisor for Ground Effect Research at Loras College.">
+  <title>Dr. Devayan Bir | Ground Effect Research</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #f8f6f1;
+      --surface: #ffffff;
+      --ink: #1d252d;
+      --muted: #667078;
+      --orange: #d94c0b;
+      --border: #e4e0d8;
+      --dark: #20272d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    .navbar {
+      background: rgba(248,246,241,0.97);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-content {
+      min-height: 82px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-decoration: none;
+    }
+
+    .brand-symbol {
+      font-size: 38px;
+      color: var(--orange);
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .brand-name {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+    }
+
+    .brand-name span {
+      display: block;
+      font-size: 9px;
+      letter-spacing: 0.38em;
+      margin-top: 5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: var(--orange);
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 86px 0 90px;
+    }
+
+    .breadcrumb {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 55px;
+    }
+
+    .breadcrumb a {
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--orange);
+    }
+
+    .breadcrumb span {
+      color: var(--orange);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 85px;
+      align-items: center;
+    }
+
+    .portrait-wrap {
+      position: relative;
+    }
+
+    .portrait {
+      display: block;
+      width: 100%;
+      height: 470px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 8px;
+      background: #dedbd5;
+    }
+
+    .portrait-label {
+      position: absolute;
+      bottom: -17px;
+      right: -15px;
+      background: var(--orange);
+      color: white;
+      padding: 16px 22px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    .eyebrow {
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.19em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      font-family: "Space Grotesk", sans-serif;
+      line-height: 1.12;
+    }
+
+    h1 {
+      font-size: clamp(48px, 5.5vw, 82px);
+      letter-spacing: -0.055em;
+      margin: 20px 0;
+    }
+
+    .hero-role {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .affiliation {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .hero-description {
+      font-size: 17px;
+      color: #4c565d;
+      margin: 28px 0;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .button-primary {
+      background: var(--orange);
+      color: white;
+    }
+
+    .button-primary:hover {
+      background: #ac3c08;
+    }
+
+    .button-outline {
+      border: 1px solid var(--ink);
+    }
+
+    .button-outline:hover {
+      background: var(--ink);
+      color: white;
+    }
+
+    /* Content */
+
+    .section {
+      padding: 85px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 38px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(30px, 3.5vw, 44px);
+      letter-spacing: -0.04em;
+      margin: 12px 0 0;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+    }
+
+    .about-grid p {
+      color: #4c565d;
+      margin: 0 0 20px;
+    }
+
+    .credentials {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .credential-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 30px;
+      min-height: 210px;
+    }
+
+    .credential-number {
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+    }
+
+    .credential-card h3 {
+      font-size: 20px;
+      margin: 20px 0 12px;
+    }
+
+    .credential-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .dark-section {
+      background: var(--dark);
+      color: white;
+    }
+
+    .dark-section .section-header h2 {
+      color: white;
+    }
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .research-card {
+      padding: 32px;
+      border: 1px solid #45505a;
+      background: #2b343c;
+    }
+
+    .research-card .number {
+      color: #ff8a4b;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .research-card h3 {
+      font-size: 21px;
+      margin: 16px 0 12px;
+    }
+
+    .research-card p {
+      font-size: 14px;
+      color: #c1c8ce;
+      margin: 0;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 30px;
+    }
+
+    .contact-card h3 {
+      font-size: 17px;
+      margin: 0 0 12px;
+    }
+
+    .contact-card a {
+      color: var(--orange);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-card p {
+      margin: 8px 0;
+      color: var(--muted);
+    }
+
+    .source-note {
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer {
+      background: #192027;
+      color: #c6ccd1;
+      padding: 35px 0;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      font-size: 12px;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #ff8a4b;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 850px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+      }
+
+      .portrait {
+        height: 380px;
+        max-width: 450px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .credentials {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav-content {
+        flex-wrap: wrap;
+        padding: 18px 0;
+      }
+
+      .nav-links {
+        gap: 16px;
+      }
+
+      .hero {
+        padding: 45px 0 65px;
+      }
+
+      .breadcrumb {
+        margin-bottom: 30px;
+      }
+
+      .portrait-label {
+        right: 0;
+      }
+
+      .research-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 60px 0;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-content">
+
+      <a href="../index.html" class="brand">
+        <div class="brand-symbol">⌁</div>
+        <div class="brand-name">
+          GROUND EFFECT
+          <span>RESEARCH</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#team">Our Team</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a>
+          &nbsp; / &nbsp;
+          <a href="../index.html#team">Research Team</a>
+          &nbsp; / &nbsp;
+          <span>Devayan Bir</span>
+        </div>
+
+        <div class="hero-grid">
+
+          <div class="portrait-wrap">
+            <img
+              src="../images/bir.png"
+              alt="Portrait of Dr. Devayan Bir"
+              class="portrait"
+            >
+
+            <div class="portrait-label">
+              FACULTY ADVISOR
+            </div>
+          </div>
+
+          <div class="hero-info">
+
+            <div class="eyebrow">
+              Ground Effect Research / Faculty
+            </div>
+
+            <h1>Dr. Devayan<br>Bir.</h1>
+
+            <div class="hero-role">
+              Associate Professor of Engineering
+              and Computer Science
+            </div>
+
+            <div class="affiliation">
+              Loras College · Dubuque, Iowa
+            </div>
+
+            <p class="hero-description">
+              Aerospace engineering educator and researcher
+              with interests in applied numerical methods,
+              engineering education, and undergraduate
+              research mentorship.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                class="button button-primary"
+                href="https://www.linkedin.com/in/devayanbir/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn ↗
+              </a>
+
+              <a
+                class="button button-outline"
+                href="https://loras.edu/people/devayan-bir/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Loras Faculty Profile ↗
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">01 / Background</div>
+          <h2>About Dr. Bir</h2>
+        </div>
+
+        <div class="about-grid">
+
+          <div>
+            <p>
+              Dr. Devayan Bir is an Associate Professor
+              of Engineering and Computer Science at
+              Loras College.
+            </p>
+
+            <p>
+              Before pursuing his doctoral studies at
+              Iowa State University, he worked in India
+              as a computer-aided analyst.
+            </p>
+          </div>
+
+          <div>
+            <p>
+              His academic and professional background
+              is rooted in aerospace engineering, with
+              interests spanning numerical methods,
+              engineering education, and collaborative
+              undergraduate research.
+            </p>
+
+            <p>
+              Outside his professional work, his interests
+              include playing guitar, soccer, and photography.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">02 / Academic Background</div>
+          <h2>Education & Credentials</h2>
+        </div>
+
+        <div class="credentials">
+
+          <article class="credential-card">
+            <div class="credential-number">2019 / DOCTORATE</div>
+            <h3>Ph.D. Aerospace Engineering</h3>
+            <p>Iowa State University</p>
+          </article>
+
+          <article class="credential-card">
+            <div class="credential-number">2017 / MASTER'S</div>
+            <h3>M.S. Aerospace Engineering</h3>
+            <p>Iowa State University</p>
+          </article>
+
+          <article class="credential-card">
+            <div class="credential-number">2012 / BACHELOR'S</div>
+            <h3>B.E. Aeronautical Engineering</h3>
+            <p>Hindustan University</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="section dark-section" id="research">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">03 / Academic Work</div>
+          <h2>Research & Professional Experience</h2>
+        </div>
+
+        <div class="research-grid">
+
+          <article class="research-card">
+            <div class="number">01 / RESEARCH</div>
+            <h3>Applied Numerical Methods</h3>
+            <p>
+              Applied numerical methods are among
+              Dr. Bir's stated research interests.
+            </p>
+          </article>
+
+          <article class="research-card">
+            <div class="number">02 / EDUCATION</div>
+            <h3>Innovative Teaching Methods</h3>
+            <p>
+              His educational research interests include
+              active learning, flipped instruction,
+              and online teaching approaches.
+            </p>
+          </article>
+
+          <article class="research-card">
+            <div class="number">03 / SCHOLARSHIP</div>
+            <h3>Publications & Mentorship</h3>
+            <p>
+              He has published peer-reviewed research,
+              presented at national conferences,
+              and co-authored articles with undergraduate
+              students while mentoring their research.
+            </p>
+          </article>
+
+          <article class="research-card">
+            <div class="number">04 / COLLABORATION</div>
+            <h3>Research Funding & Partnerships</h3>
+            <p>
+              His work has received National Science
+              Foundation funding. His official faculty
+              biography also describes collaborations
+              involving NASA and the Iowa Space Grant
+              Consortium.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GROUND EFFECT PROJECT -->
+    <section class="section">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">04 / Current Project</div>
+          <h2>Ground Effect Research</h2>
+        </div>
+
+        <div class="about-grid">
+
+          <div>
+            <p>
+              Dr. Bir serves as faculty advisor for
+              our Ground Effect Research project
+              at Loras College.
+            </p>
+
+            <p>
+              The project investigates aerodynamic
+              behavior near the ground, using
+              computational fluid dynamics as a
+              research and analysis tool.
+            </p>
+          </div>
+
+          <div>
+            <p>
+              This research brings together student
+              researchers and faculty mentorship
+              to explore aerodynamic principles,
+              computational modeling, and engineering
+              analysis.
+            </p>
+
+            <a
+              class="button button-outline"
+              href="../index.html#research"
+            >
+              Explore Our Research →
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="eyebrow">05 / Connect</div>
+          <h2>Contact & Profiles</h2>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-card">
+            <h3>Academic Contact</h3>
+
+            <p>
+              Email:
+              <a href="mailto:devayan.bir@loras.edu">
+                devayan.bir@loras.edu
+              </a>
+            </p>
+
+            <p>
+              Phone:
+              <a href="tel:+15635887186">
+                563-588-7186
+              </a>
+            </p>
+
+            <p>Loras College · Dubuque, Iowa</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Professional Profiles</h3>
+
+            <p>
+              <a
+                href="https://www.linkedin.com/in/devayanbir/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn ↗
+              </a>
+            </p>
+
+            <p>
+              <a
+                href="https://loras.edu/people/devayan-bir/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Official Loras College Biography ↗
+              </a>
+            </p>
+          </div>
+
+        </div>
+
+        <p class="source-note">
+          Biographical information and credentials
+          summarized from the official Loras College
+          faculty directory. Project-specific information
+          is provided by the Ground Effect Research team.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-content">
+
+      <div>
+        Ground Effect Research · Loras College
+      </div>
+
+      <a href="../index.html#team">
+        ← Back to Research Team
+      </a>
+
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ground Effect Research at Loras College — exploring how proximity to the ground influences airfoil aerodynamics through computational investigation." />
+  <title>Ground Effect Research | Loras College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ground Effect Research home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>GROUND EFFECT <strong>RESEARCH</strong></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#approach">Approach</a><a href="research/cfd.html">CFD Methodology</a><a href="#visuals">Visuals</a><a href="#team">Team</a><a href="#contact" class="nav-cta">Get in Touch</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> AERODYNAMICS / ONGOING RESEARCH</div><h1 id="hero-title">Ground<br><em>Effect.</em></h1><p class="hero-lead">Exploring the science of flight near the ground.</p><p class="hero-description">An early-stage Loras College investigation into how ground proximity changes airfoil aerodynamics and what those changes could mean for more efficient low-flying aircraft.</p><div class="hero-actions"><a class="button button-primary" href="#research">Explore our research <span aria-hidden="true">↗</span></a><a class="text-link" href="#about">Discover ground effect <span aria-hidden="true">↓</span></a></div><div class="hero-affiliation"><span class="affiliation-dot"></span> RESEARCH PROJECT <span class="affiliation-divider"></span> LORAS COLLEGE</div></div>
+      <div class="hero-visual"><div class="hero-image-wrap"><img src="assets/assets/ground-effect-preliminary.png"
+     alt="Preliminary ground-effect CFD simulation provided by our faculty advisor" /><div class="image-corner top-left"></div><div class="image-corner bottom-right"></div></div><div class="visual-caption"><span>FIG. 01 / PRELIMINARY GROUND EFFECT SIMULATION</span><span>PROJECT MATERIAL</span></div><div class="hero-side-label" aria-hidden="true">AERODYNAMIC INVESTIGATION — 2026</div></div>
+    </section>
+    <section class="topic-strip" aria-label="Research themes"><div class="container topic-strip-inner"><span>OUR AREAS OF INVESTIGATION</span><span>01 <b>Ground clearance</b></span><span>02 <b>Pressure distribution</b></span><span>03 <b>Aerodynamic forces</b></span></div></section>
+    <section id="about" class="section about-section"><div class="container about-grid"><div><div class="section-kicker">01 / THE PHENOMENON</div><h2>What happens when a wing flies <em>close to the ground?</em></h2></div><div class="about-copy"><p>Ground effect describes the changes in aerodynamic behavior that occur when a lifting surface operates near the ground. The nearby surface alters the flow around the wing and can influence lift, drag, and aerodynamic efficiency.</p><p>Understanding these changes matters for aircraft performance, wing-in-ground-effect vehicles, and the broader study of fluid mechanics.</p><a class="inline-link" href="#approach">See how we're studying it <span aria-hidden="true">↗</span></a></div></div><div class="container"><div class="concept-figure" role="img" aria-label="Conceptual diagram of an airfoil flying above the ground, showing height h, chord c, and airflow direction"><div class="figure-heading"><span>THE CORE RELATIONSHIP</span><span>CONCEPTUAL DIAGRAM / NOT TO SCALE</span></div><svg viewBox="0 0 1000 310" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#dc6938" stroke-width="1.5"/></marker></defs><g fill="none" stroke="#b7b6b1" stroke-width="2" opacity=".65"><path d="M30 65 C180 65 235 42 350 42 S580 65 950 45"/><path d="M30 110 C170 110 235 85 345 85 S620 110 950 90"/><path d="M30 154 C165 154 245 132 340 130 S600 155 950 143"/></g><path d="M260 160 C330 108 445 103 605 143 C520 151 375 169 260 160Z" fill="#34383a" stroke="#34383a" stroke-width="2"/><path d="M260 160 C365 178 500 161 605 143" stroke="#dc6938" stroke-width="3" fill="none"/><path d="M40 250H960" stroke="#3e4141" stroke-width="4"/><g stroke="#bbb9b3" stroke-width="1.5"><path d="M60 252l-12 15M90 252l-12 15M120 252l-12 15M150 252l-12 15M180 252l-12 15M210 252l-12 15M240 252l-12 15M270 252l-12 15M300 252l-12 15M330 252l-12 15M360 252l-12 15M390 252l-12 15M420 252l-12 15M450 252l-12 15M480 252l-12 15M510 252l-12 15M540 252l-12 15M570 252l-12 15M600 252l-12 15M630 252l-12 15M660 252l-12 15M690 252l-12 15M720 252l-12 15M750 252l-12 15M780 252l-12 15M810 252l-12 15M840 252l-12 15M870 252l-12 15M900 252l-12 15M930 252l-12 15"/></g><path d="M625 147V247" stroke="#dc6938" stroke-width="2" marker-end="url(#arrow)"/><path d="M625 247V151" stroke="#dc6938" stroke-width="2" marker-end="url(#arrow)"/><text x="641" y="205" font-size="17" font-family="sans-serif" fill="#dc6938">h</text><path d="M260 190H605" stroke="#898a86" stroke-dasharray="5 5"/><text x="430" y="210" text-anchor="middle" font-size="16" fill="#555" font-family="sans-serif">chord (c)</text><text x="60" y="40" font-size="15" fill="#686b6a" font-family="sans-serif">FREESTREAM AIRFLOW →</text><text x="815" y="295" font-size="15" fill="#686b6a" font-family="sans-serif">GROUND PLANE</text></svg><div class="figure-footer"><span>GROUND CLEARANCE RELATIVE TO CHORD LENGTH</span><strong>h / c</strong></div></div></div></section>
+    <section id="research" class="section research-section">
+      <div class="container">
+        <div class="research-top">
+          <div>
+            <div class="section-kicker section-kicker-light">02 / OUR RESEARCH</div>
+            <h2>Studying the physics.<br><em>Exploring the potential.</em></h2>
+          </div>
+          <p>Our ongoing research examines how proximity to the ground changes airflow, pressure distribution, lift, and drag. The longer-term motivation is to better understand the aerodynamic efficiency of low-flying commercial aircraft and wing-in-ground-effect vehicles. Our current work focuses on airfoil-level CFD.</p>
+        </div>
+        <div class="research-cards">
+          <article class="research-card">
+            <span class="card-index">01 / AIRFOIL SELECTION</span>
+            <div class="card-symbol airfoil-symbol" aria-hidden="true"><svg viewBox="0 0 210 110"><path d="M10 70C55 25 110 28 200 60C135 67 68 76 10 70Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 70H200" stroke="currentColor" stroke-width="1" stroke-dasharray="4 5" opacity=".5"/></svg></div>
+            <h3>Why NACA 4412?</h3>
+            <p>We selected the NACA 4412 as our initial airfoil, informed in part by published ground-effect studies that include experimental and CFD comparisons for this profile.</p>
+          </article>
+          <article class="research-card">
+            <span class="card-index">02 / CURRENT WORK — CFD</span>
+            <div class="card-symbol mesh-symbol" aria-hidden="true"><svg viewBox="0 0 210 110"><g stroke="currentColor" fill="none" stroke-width="1.2"><path d="M10 10H200V100H10Z M10 32H200M10 55H200M10 78H200M35 10V100M60 10V100M85 10V100M110 10V100M135 10V100M160 10V100M185 10V100"/><path d="M45 67C90 40 133 43 173 63" stroke="#e77a48" stroke-width="3"/></g></svg></div>
+            <h3>OpenFOAM Simulation</h3>
+            <p>Our team is beginning CFD investigations of the airfoil and preparing to study how flow and surface pressure change under different operating conditions.</p>
+          </article>
+          <article class="research-card">
+            <span class="card-index">03 / FUTURE DIRECTION</span>
+            <div class="card-symbol chart-symbol" aria-hidden="true"><svg viewBox="0 0 210 110"><path d="M18 8V95H200" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 80C60 75 80 43 115 50S165 30 195 14" fill="none" stroke="#e77a48" stroke-width="3"/><path d="M20 90C60 88 80 74 115 72S165 64 195 60" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 5"/></svg></div>
+            <h3>AI-Assisted Analysis</h3>
+            <p>We plan to explore physics-informed neural networks (PINNs) and DoMINO for future flow prediction and more complex geometries. Neither method has been applied to this project yet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="approach" class="section approach-section">
+      <div class="container approach-grid">
+        <div>
+          <div class="section-kicker">03 / RESEARCH APPROACH</div>
+          <h2>From geometry<br>to <em>insight.</em></h2>
+          <p class="approach-intro">Our initial phase uses OpenFOAM CFD to establish an airfoil-level foundation. The research proposal outlines pressure-coefficient analysis, ground-clearance comparisons, and later AI-based methods; those comparisons and AI extensions are not presented here as completed results.</p>
+          <p class="approach-intro"><strong>Research foundation:</strong> Previous NACA 4412 ground-effect investigations provide experimental and computational comparisons that helped inform our airfoil selection. Published results guide our approach, but they are not results generated by our team.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><span>01</span><div><h3>Select the airfoil</h3><p>Use prior literature to inform the choice of the NACA 4412 and identify relevant aerodynamic quantities.</p></div></div>
+          <div class="step"><span>02</span><div><h3>Develop the CFD setup</h3><p>Work with the airfoil geometry, computational mesh, flow conditions, and boundary conditions in OpenFOAM.</p></div></div>
+          <div class="step"><span>03</span><div><h3>Investigate ground effect</h3><p>Plan comparisons of pressure distributions and aerodynamic forces as ground clearance and flow conditions vary.</p></div></div>
+          <div class="step"><span>04</span><div><h3>Extend and validate</h3><p>As the project advances, compare trustworthy results with published data and explore PINNs and DoMINO as future methods.</p></div></div>
+        </div>
+      </div>
+    </section>
+    
+<section id="visuals" class="section visuals-section">
+
+    <div class="container">
+
+        <div class="visuals-heading">
+
+            <div>
+                <div class="section-kicker">
+                    04 / PROJECT VISUALS
+                </div>
+
+                <h2>Research, <em>visualized.</em></h2>
+            </div>
+
+            <p>
+                Exploring aerodynamic behavior through
+                computational simulations, mesh development,
+                and preliminary ground-effect investigations.
+            </p>
+
+        </div>
+
+        <div class="simulation-gallery">
+
+            <!-- BASELINE SIMULATION -->
+
+            <figure class="simulation-card">
+
+                <div class="simulation-image">
+
+                    <img
+                        src="assets/assets/pressure-7-5.png"
+                        alt="Baseline NACA 4412 pressure distribution"
+                        loading="lazy"
+                    >
+
+                    <span class="simulation-label">
+                        BASELINE CFD
+                    </span>
+
+                </div>
+
+                <figcaption class="simulation-info">
+
+                    <span class="simulation-number">
+                        FIGURE 01 / WITHOUT GROUND EFFECT
+                    </span>
+
+                    <h3>Baseline Aerodynamic Analysis</h3>
+
+                    <p>
+                        Pressure distribution around the NACA 4412
+                        airfoil at a 0° angle of attack using the
+                        Spalart–Allmaras turbulence model.
+                    </p>
+
+                    <a href="research/cfd.html#baseline"
+                       class="simulation-link">
+                        Explore simulation →
+                    </a>
+
+                </figcaption>
+
+            </figure>
+
+            <!-- GROUND EFFECT SIMULATION -->
+
+            <figure class="simulation-card">
+
+                <div class="simulation-image">
+
+                    <img
+                        src="assets/assets/ground-effect-preliminary.png"
+                        alt="Preliminary airfoil simulation with a ground boundary"
+                        loading="lazy"
+                    >
+
+                    <span class="simulation-label">
+                        GROUND EFFECT CFD
+                    </span>
+
+                </div>
+
+                <figcaption class="simulation-info">
+
+                    <span class="simulation-number">
+                        FIGURE 02 / WITH GROUND EFFECT
+                    </span>
+
+                    <h3>Ground Effect Investigation</h3>
+
+                    <p>
+                        Preliminary computational visualization
+                        exploring airflow around an airfoil
+                        operating above a ground boundary.
+                    </p>
+
+                    <a href="research/cfd.html#ground-effect"
+                       class="simulation-link">
+                        Explore simulation →
+                    </a>
+
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+        <div class="simulation-bottom">
+
+            <div class="visuals-note">
+
+                <span class="orange-star">✳</span>
+
+                <p>
+                    Preliminary research visualizations.
+                    Quantitative comparisons and validation
+                    remain part of our ongoing investigation.
+                </p>
+
+            </div>
+
+            <a href="research/cfd.html"
+               class="button button-primary">
+
+                Explore Full CFD Research ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RESEARCH TEAM SECTION -->
+<section id="team" class="section team-section" aria-labelledby="team-title">
+  <div class="container">
+
+    <div class="team-heading">
+      <div>
+        <div class="section-kicker">
+          05 / THE PEOPLE BEHIND THE RESEARCH
+        </div>
+        <h2 id="team-title">Meet the <em>research team.</em></h2>
+      </div>
+
+      <p>
+        Faculty guidance and student collaboration drive
+        this ongoing investigation at Loras College.
+      </p>
+    </div>
+
+    <!-- FACULTY ADVISOR -->
+    <div class="advisor-card">
+
+      <img
+        src="images/bir.png"
+        alt="Dr. Devayan Bir"
+        class="advisor-photo team-photo"
+      >
+
+      <div class="advisor-info">
+        <span class="profile-label">
+          FACULTY ADVISOR / RESEARCH MENTOR
+        </span>
+
+        <h3>Dr. Devayan Bir</h3>
+
+<a
+  href="team/devayan-bir.html"
+  class="team-link"
+>
+  View Full Profile →
+</a>
+
+        <p>Faculty Advisor · Loras College</p>
+
+        <p class="profile-note">
+          Providing faculty guidance and mentorship
+          throughout the Ground Effect Research project.
+        </p>
+
+        <a
+          href="https://www.linkedin.com/in/devayanbir/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="team-link"
+        >
+          View LinkedIn Profile ↗
+        </a>
+      </div>
+
+    </div>
+
+    <!-- STUDENT RESEARCHERS -->
+    <div class="student-heading">
+      <h3>Student Researchers</h3>
+      <span>PROJECT CONTRIBUTORS</span>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- HORIA -->
+      <article class="member-card">
+
+        <img
+          src="images/horia.jpg"
+          alt="Horia Popa"
+          class="member-photo team-photo"
+        >
+
+        <div class="member-info">
+          <span class="profile-label">STUDENT RESEARCHER</span>
+
+          <h3>Horia Popa</h3>
+          <a href="team/horia-popa.html" class="team-link">
+    View Full Profile →
+</a>
+          <p>Loras College</p>
+
+          <a
+            href="https://www.linkedin.com/in/horia-popa-681102358/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="team-link"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+
+      </article>
+
+      <!-- JOAQUIN -->
+      <article class="member-card">
+
+        <img
+          src="images/headshot.jpeg"
+          alt="Joaquin Maidana Borjas"
+          class="member-photo team-photo"
+        >
+
+        <div class="member-info">
+          <span class="profile-label">STUDENT RESEARCHER</span>
+
+          <h3>Joaquin Maidana Borjas</h3>
+
+<a href="team/joaquin-maidana.html" class="team-link">
+    View Full Profile →
+</a>
+
+          <p>Loras College</p>
+
+          <a
+            href="https://www.linkedin.com/in/joaquin-maidana-borjas-a9b06b385/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="team-link"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+
+      </article>
+
+      <!-- EVAN -->
+      <article class="member-card">
+
+        <img
+          src="images/evan.jpg"
+          alt="Evan Schlichting"
+          class="member-photo team-photo"
+        >
+
+        <div class="member-info">
+          <span class="profile-label">STUDENT RESEARCHER</span>
+
+          <h3>Evan Schlichting</h3>
+
+<a href="team/evan-schlichting.html" class="team-link">
+    View Full Profile →
+</a>
+          <p>Loras College</p>
+
+          <a
+            href="https://www.linkedin.com/in/evan-schlichting-b9b673329/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="team-link"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact-section">
+    <div class="container contact-layout">
+
+        <div class="contact-content">
+            <span class="eyebrow">CONNECT WITH OUR TEAM</span>
+
+            <h2>Let's talk research.</h2>
+
+            <p>
+                Interested in our Ground Effect CFD research,
+                potential collaborations, or learning more
+                about our work? Get in touch with our faculty
+                advisor, Dr. Devayan Bir.
+            </p>
+
+            <a href="mailto:devayan.bir@loras.edu"
+               class="contact-button">
+                Email Dr. Bir →
+            </a>
+        </div>
+
+        <div class="contact-advisor">
+            <img src="images/bir.png"
+                 alt="Dr. Devayan Bir">
+
+            <div>
+                <h3>Dr. Devayan Bir</h3>
+                <p>Faculty Advisor · Loras College</p>
+
+                <a href="team/devayan-bir.html">
+                    View Full Profile →
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner">
+    <span>GROUND EFFECT <strong>RESEARCH</strong></span>
+    <span>LORAS COLLEGE · RESEARCH SHOWCASE</span><span>© 
+      <span id="year">2026</span></span></div></footer>
+</body>
+</html>
